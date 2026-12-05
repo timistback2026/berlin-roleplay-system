@@ -1,9 +1,9 @@
 Datenschutzerklärung – Berlin Roleplay System
 Stand: 05.12.2026
-Hinweis: Alle Angaben in [eckigen Klammern] musst du vor der Veröffentlichung durch deine eigenen Daten ersetzen.
+
 1. Verantwortlicher
 Verantwortlich für die Datenverarbeitung durch den Discord-Bot „Berlin Roleplay System“ (nachfolgend „Berlin Roleplay System“) ist:
-[Tim Wieczorek/ ] [Martin-luther-ring 27, 98574 Schmalkalden, Deutschland] E-Mail: [wieczorek.tim.nww@gmail.com 
+Tim Wieczorek/Martin-luther-ring 27, 98574 Schmalkalden, Deutschland] E-Mail:wieczorek.tim.nww@gmail.com 
 2. Allgemeines
 Der Bot ist ein Verwaltungs- und Roleplay-Bot für Discord-Server. Er stellt unter anderem Team-Verwaltung (Ränge, Verwarnungen), Bewerbungs- und Partnerschaftsformulare, ein Ticketsystem, Verifizierung, Willkommens- und Abschiedsnachrichten, Roleplay-Status-Meldungen sowie einen Support-Warteraum mit Musik bereit.
 Der Bot liest keine normalen Chat-Nachrichten mit und nutzt den Message-Content-Intent nicht. Er reagiert nur auf Slash-Commands, Buttons, Auswahlmenüs und Formulare (Modals) sowie auf die Ereignisse Beitritt/Austritt von Mitgliedern und Betreten von Sprachkanälen.
@@ -50,13 +50,13 @@ Du hast nach der DSGVO das Recht auf:
 • Datenübertragbarkeit (Art. 20),
 • Widerspruch gegen Verarbeitungen aufgrund berechtigter Interessen (Art. 21),
 • Widerruf erteilter Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3).
-Sende dafür eine Nachricht an [deine Kontakt-E-Mail] oder auf den Support-Server und gib deine Discord-Nutzer-ID an, damit wir deine Daten zuordnen können.
+Sende dafür eine Nachricht an wieczorek.tim.nww@gmail.com oder auf den Support-Server und gib deine Discord-Nutzer-ID an, damit wir deine Daten zuordnen können.
 Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.
 9. Mindestalter
 Der Bot darf nur von Personen genutzt werden, die die Altersvorgaben von Discord erfüllen (derzeit mindestens 13 Jahre bzw. das in deinem Land geltende Mindestalter). Wir erheben wissentlich keine Daten von Personen unterhalb dieses Alters.
 10. Datensicherheit
 Wir treffen angemessene technische und organisatorische Maßnahmen, um deine Daten zu schützen (z. B. Zugriffsbeschränkung auf den Server, geheime Aufbewahrung des Bot-Tokens, regelmäßige Sicherungen). Eine vollständig sichere Datenübertragung und -speicherung kann trotzdem nicht garantiert werden.
 11. Änderungen
-Wir können diese Datenschutzerklärung anpassen, wenn sich der Bot oder die Rechtslage ändert. Die jeweils aktuelle Fassung ist unter [Link zu dieser Seite] abrufbar.
-12. Kontakt
+Wir können diese Datenschutzerklärung anpassen, wenn sich der Bot oder die Rechtslage ändert. Die jeweils aktuelle Fassung ist unter abrufbar.
+13. Kontakt
 Bei Fragen zum Datenschutz: wieczorek.tim.nww@gmail.com
