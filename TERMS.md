@@ -1,8 +1,8 @@
 Nutzungsbedingungen – Berlin Roleplay System
 Stand: 05.12.2026
-Hinweis: Alle Angaben in [eckigen Klammern] musst du vor der Veröffentlichung durch deine eigenen Daten ersetzen.
+
 1. Geltungsbereich
-Diese Nutzungsbedingungen gelten für die Nutzung des Discord-Bots „Berlin Roleplay System“ (nachfolgend „der Bot“), betrieben von [Tjm] (nachfolgend „Betreiber“). Mit dem Hinzufügen des Bots zu einem Server oder der Nutzung seiner Funktionen erklärst du dich mit diesen Bedingungen einverstanden. Wenn du den Bot nicht nach diesen Bedingungen nutzen möchtest, entferne ihn von deinem Server bzw. nutze ihn nicht.
+Diese Nutzungsbedingungen gelten für die Nutzung des Discord-Bots „Berlin Roleplay System“ (nachfolgend „der Bot“), betrieben von Tim (nachfolgend „Betreiber“). Mit dem Hinzufügen des Bots zu einem Server oder der Nutzung seiner Funktionen erklärst du dich mit diesen Bedingungen einverstanden. Wenn du den Bot nicht nach diesen Bedingungen nutzen möchtest, entferne ihn von deinem Server bzw. nutze ihn nicht.
 2. Leistungsbeschreibung
 Der Bot stellt Funktionen für Roleplay- und Community-Server bereit, insbesondere:
 • Team-Verwaltung (Aufnahme, Beförderung, Degradierung, Entfernung, Verwarnungen, Team-Liste),
@@ -35,7 +35,7 @@ Es ist untersagt, den Bot zu nutzen, um:
 6. Verfügbarkeit
 Der Bot wird kostenlos und ohne Gewähr bereitgestellt. Es besteht kein Anspruch auf ständige Verfügbarkeit, Fehlerfreiheit oder bestimmte Funktionen. Wartungsarbeiten, Störungen bei Discord oder beim Hosting können zu Ausfällen führen.
 7. Daten und Datenschutz
-Welche Daten der Bot verarbeitet, ist in der Datenschutzerklärung beschrieben: [Link zur Datenschutzerklärung].
+Welche Daten der Bot verarbeitet, ist in der Datenschutzerklärung beschrieben.
 8. Sperrung und Beendigung
 Der Betreiber kann einzelne Nutzer oder Server ohne Vorankündigung von der Nutzung ausschließen, insbesondere bei Verstößen gegen diese Bedingungen oder bei Missbrauch. Server-Betreiber können den Bot jederzeit vom Server entfernen. Auf Wunsch können die Daten des Servers gelöscht werden (siehe Datenschutzerklärung).
 9. Haftung
@@ -43,7 +43,7 @@ Der Betreiber haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei V
 10. Geistiges Eigentum
 Der Bot, sein Name, Quellcode, Design und die Inhalte des Betreibers sind urheberrechtlich geschützt. Eine Nutzung des Bots begründet keine Rechte daran, außer dem Recht, den Bot im Rahmen dieser Bedingungen zu verwenden.
 11. Änderungen der Bedingungen
-Der Betreiber kann diese Nutzungsbedingungen ändern. Die aktuelle Fassung ist unter [Link zu dieser Seite] abrufbar. Wenn du den Bot nach einer Änderung weiter nutzt, giltst du die geänderten Bedingungen als akzeptiert.
+Der Betreiber kann diese Nutzungsbedingungen ändern. Die aktuelle Fassung ist  abrufbar. Wenn du den Bot nach einer Änderung weiter nutzt, giltst du die geänderten Bedingungen als akzeptiert.
 12. Schlussbestimmungen
 Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts; zwingende Verbraucherschutzvorschriften des Staates, in dem du lebst, bleiben unberührt. Sollten einzelne Bestimmungen unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.
 
